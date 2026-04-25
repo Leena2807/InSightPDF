@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Uploaded PDFs & generated files
+backend/storage/
+backend/storage/uploads/
+
+# Logs
+*.log
+
+# Model cache
+.cache/
+.huggingface/
+__pycache__/
+*.pyc
+.env
+venv/
+
+# ======================
+# Node / React
+# ======================
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# Python / Flask
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.env
+venv/
+env/
+ENV/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Uploads / Generated files
+# ======================
+backend/storage/
+backend/static/
+
+# ======================
+# Secrets
+# ======================
+*.env
